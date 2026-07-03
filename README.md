@@ -1,22 +1,23 @@
-# coot-cli
+# coot
 
-Coot command-line client releases.
+Package Codex/Claude-built iOS apps for device testing, anywhere.
 
 ## Install
 
 ```bash
-brew tap coot-ai/tap && brew install coot
+brew install coot-ai/tap/coot
 ```
 
 ## Upgrade
 
 ```bash
+brew update
 brew upgrade coot
 ```
 
-## Check
+## Test
 
 ```bash
+brew test coot
 coot version
-coot help
-```
+``
