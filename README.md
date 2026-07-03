@@ -20,4 +20,4 @@ brew upgrade coot
 ```bash
 brew test coot
 coot version
-``
+```
