@@ -15,6 +15,15 @@ brew update
 brew upgrade coot
 ```
 
+or
+
+```bash
+# This can fix version caching issues.
+cd /opt/homebrew/Library/Taps/coot-ai/homebrew-tap
+git pull
+brew upgrade coot
+```
+
 ## Test
 
 ```bash
